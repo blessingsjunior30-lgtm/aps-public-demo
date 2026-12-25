@@ -109,11 +109,43 @@ footer{padding:12px 30px 24px;color:#82909d;font-size:10px}
 </tbody></table></div><div class="notice">Medication names are shown solely to illustrate the interface. This page does not recommend doses, initiate treatment or validate prescriptions.</div>
 </section>
 <section class="page" id="alerts">
-<div class="pagehead"><div><div class="eyebrow">Medication safety</div><h1>Safety alerts</h1><div class="muted">Illustrative alerts awaiting a qualified professional's assessment.</div></div></div>
-<div class="panel"><div class="panelhead"><h3>Open alerts</h3><span>2 examples</span></div>
-<div class="alert"><strong>Potential drug interaction · DEMO-001</strong><p>Illustrative screening result only. The underlying medication pair and clinical relevance must be checked against a trusted, current reference and the patient's circumstances.</p><button class="btn" onclick="demoMessage('Demo only: alert review and resolution are not connected to a clinical rules engine.')">Review alert</button></div>
-<div class="alert"><strong>Monitoring data incomplete · DEMO-002</strong><p>Example data-quality alert. A pharmacist would confirm what information is required and document follow-up.</p><button class="btn" onclick="demoMessage('Demo only: no patient record will be changed.')">Review alert</button></div>
-</div><div class="notice">APS alerts are intended to support—not replace—professional judgement. No alert on this demo is a real clinical finding.</div>
+<div class="pagehead"><div><div class="eyebrow">Medication safety workspace</div><h1>Safety alert review</h1><div class="muted">A structured view for reviewing potential medication-related risks.</div></div><span class="pill amber">2 demo alerts awaiting review</span></div>
+<div class="panel"><div class="panelhead"><h3>Alert worklist</h3><span>Fictional records · Read-only</span></div>
+<table><thead><tr><th>Alert</th><th>Patient</th><th>Category</th><th>Priority</th><th>Workflow status</th></tr></thead><tbody>
+<tr><td class="patient">ALT-DEMO-001</td><td>DEMO-001 · Tadala Banda</td><td>Potential interaction</td><td><span class="pill amber">Review</span></td><td><span class="pill amber">Unreviewed</span></td></tr>
+<tr><td class="patient">ALT-DEMO-002</td><td>DEMO-002 · Chisomo Phiri</td><td>Monitoring information</td><td><span class="pill amber">Review</span></td><td><span class="pill amber">Unreviewed</span></td></tr>
+</tbody></table></div>
+<div class="columns">
+<div>
+<div class="panel"><div class="panelhead"><h3>ALT-DEMO-001 · Potential interaction</h3><span class="pill amber">Illustrative flag</span></div>
+<div class="detailrow"><span>Patient</span><strong>Tadala Banda · DEMO-001</strong></div>
+<div class="detailrow"><span>Alert source</span><strong>Demo screening placeholder</strong></div>
+<div class="detailrow"><span>Medication pair</span><strong>Not specified in this demo</strong></div>
+<div class="detailrow"><span>Clinical significance</span><strong>Not assessed</strong></div>
+<div class="detailrow"><span>Workflow status</span><strong>Awaiting pharmacist review</strong></div>
+<div class="notice">This placeholder is not a verified drug interaction. A real workflow must identify the exact medicines, validate the alert against an approved current reference, assess patient-specific context and document the professional decision.</div>
+</div>
+<div class="panel"><div class="panelhead"><h3>ALT-DEMO-002 · Monitoring information incomplete</h3><span class="pill amber">Data-quality flag</span></div>
+<div class="detailrow"><span>Patient</span><strong>Chisomo Phiri · DEMO-002</strong></div>
+<div class="detailrow"><span>Missing information</span><strong>Not specified in this demo</strong></div>
+<div class="detailrow"><span>Clinical significance</span><strong>Not assessed</strong></div>
+<div class="detailrow"><span>Workflow status</span><strong>Awaiting review</strong></div>
+</div>
+</div>
+<div>
+<div class="panel"><div class="panelhead"><h3>Professional review checklist</h3><span>Example workflow</span></div>
+<div class="activity"><div class="dot"></div><div><p><strong>Confirm the patient and current medication list</strong></p><time>Verify record accuracy and relevant dates.</time></div></div>
+<div class="activity"><div class="dot"></div><div><p><strong>Check a trusted, current clinical reference</strong></p><time>Confirm the alert is supported by an approved source.</time></div></div>
+<div class="activity"><div class="dot"></div><div><p><strong>Assess individual clinical context</strong></p><time>Consider relevant history, monitoring and other patient factors.</time></div></div>
+<div class="activity"><div class="dot"></div><div><p><strong>Document the professional decision</strong></p><time>Record rationale, action and follow-up where appropriate.</time></div></div>
+<div class="notice">Checklist shown for interface design only. No clinical review has been performed and no decision is implied.</div>
+</div>
+<div class="panel"><div class="panelhead"><h3>Alert actions</h3><span>Disabled in demo</span></div>
+<p class="muted small">In a validated APS workflow, authorised professionals would record a review outcome, rationale and follow-up. These controls are intentionally unavailable here.</p>
+<button class="btn" disabled>Record review outcome</button> <button class="btn" disabled>Resolve alert</button>
+</div>
+</div></div>
+<div class="notice">APS alerts are intended to support—not replace—professional judgement. All alerts on this page are fictional interface examples, not real clinical findings or prescribing advice.</div>
 </section>
 <section class="page" id="assessments">
 <div class="pagehead"><div><div class="eyebrow">Clinical pharmacy</div><h1>Clinical assessments</h1><div class="muted">Example structure for documenting medication-related assessments.</div></div><button class="btn primary" onclick="demoMessage('Assessment entry is disabled in this read-only demonstration.')">＋ New assessment</button></div>
