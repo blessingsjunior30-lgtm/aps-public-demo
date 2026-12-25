@@ -165,9 +165,45 @@ footer{padding:12px 30px 24px;color:#82909d;font-size:10px}
 <div class="notice">Assessment records shown here are fictional examples of documentation structure. No clinical assessment has been performed and no treatment recommendation is being made.</div>
 </section>
 <section class="page" id="reports">
-<div class="pagehead"><div><div class="eyebrow">Insights</div><h1>Reports</h1><div class="muted">Example operational summaries.</div></div><button class="btn" onclick="demoMessage('Report export is disabled in this demonstration.')">Export report</button></div>
-<div class="metrics"><div class="metric"><div class="label">Reviews documented</div><div class="value">84</div><div class="trend">Illustrative total</div></div><div class="metric"><div class="label">Interventions recorded</div><div class="value">31</div><div class="trend">Illustrative total</div></div><div class="metric"><div class="label">Follow-ups pending</div><div class="value">12</div><div class="trend">Illustrative total</div></div><div class="metric"><div class="label">Demo period</div><div class="value" style="font-size:20px">30 days</div><div class="trend">Sample view</div></div></div>
-<div class="panel"><h3>Report categories</h3><div class="detailrow"><span>Medication reviews</span><strong>84</strong></div><div class="detailrow"><span>Medication-related problems</span><strong>26</strong></div><div class="detailrow"><span>Pharmacist interventions</span><strong>31</strong></div><div class="detailrow"><span>Follow-up tasks</span><strong>12</strong></div></div>
+<div class="pagehead"><div><div class="eyebrow">Insights</div><h1>Reports & analytics</h1><div class="muted">Operational summaries to help a pharmacy team monitor its work.</div></div><button class="btn" onclick="demoMessage('Report export is disabled in this fictional, read-only demonstration.')">Export report</button></div>
+<div class="metrics">
+<div class="metric"><div class="label">Medication reviews</div><div class="value">84</div><div class="trend">Illustrative total</div></div>
+<div class="metric"><div class="label">Interventions recorded</div><div class="value">31</div><div class="trend">Illustrative total</div></div>
+<div class="metric"><div class="label">Follow-ups pending</div><div class="value">12</div><div class="trend">Illustrative total</div></div>
+<div class="metric"><div class="label">Reporting period</div><div class="value" style="font-size:20px">30 days</div><div class="trend">Sample view</div></div>
+</div>
+<div class="columns">
+<div>
+<div class="panel"><div class="panelhead"><h3>Pharmacy activity summary</h3><span>Fictional monthly totals</span></div>
+<div style="display:grid;gap:15px">
+<div><div class="detailrow"><span>Medication reviews</span><strong>84</strong></div><div style="height:9px;background:#edf1f4;border-radius:8px;overflow:hidden"><div style="width:84%;height:100%;background:var(--teal);border-radius:8px"></div></div></div>
+<div><div class="detailrow"><span>Interventions recorded</span><strong>31</strong></div><div style="height:9px;background:#edf1f4;border-radius:8px;overflow:hidden"><div style="width:37%;height:100%;background:#5b8fb2;border-radius:8px"></div></div></div>
+<div><div class="detailrow"><span>Follow-ups completed</span><strong>19</strong></div><div style="height:9px;background:#edf1f4;border-radius:8px;overflow:hidden"><div style="width:23%;height:100%;background:#7eaa8c;border-radius:8px"></div></div></div>
+<div><div class="detailrow"><span>Follow-ups pending</span><strong>12</strong></div><div style="height:9px;background:#edf1f4;border-radius:8px;overflow:hidden"><div style="width:14%;height:100%;background:#d5a34f;border-radius:8px"></div></div></div>
+</div><div class="notice">Illustrative counts only. These figures are not calculated from real pharmacy activity.</div></div>
+<div class="panel"><div class="panelhead"><h3>Report categories</h3><span>Example catalogue</span></div>
+<div class="detailrow"><span>Medication review summary</span><strong>Available in concept</strong></div>
+<div class="detailrow"><span>Medication-related problems</span><strong>Available in concept</strong></div>
+<div class="detailrow"><span>Pharmacist interventions</span><strong>Available in concept</strong></div>
+<div class="detailrow"><span>Follow-up tracking</span><strong>Available in concept</strong></div>
+<div class="detailrow"><span>Safety alert summary</span><strong>Available in concept</strong></div>
+</div>
+</div>
+<div>
+<div class="panel"><div class="panelhead"><h3>Follow-up status</h3><span>Fictional tasks</span></div>
+<div class="detailrow"><span>Completed</span><strong><span class="pill green">19</span></strong></div>
+<div class="detailrow"><span>Pending</span><strong><span class="pill amber">12</span></strong></div>
+<div class="detailrow"><span>Overdue</span><strong><span class="pill red">3</span></strong></div>
+<p class="muted small">A future connected report would calculate these values from authorised, audited records and selected date filters.</p>
+</div>
+<div class="panel"><div class="panelhead"><h3>Recent report activity</h3><span>Sample entries</span></div>
+<div class="activity"><div class="dot"></div><div><p><strong>Medication review summary</strong></p><time>Today · Demo Pharmacist · Preview only</time></div></div>
+<div class="activity"><div class="dot"></div><div><p><strong>Intervention overview</strong></p><time>Yesterday · Demo Pharmacist · Preview only</time></div></div>
+<div class="activity"><div class="dot"></div><div><p><strong>Follow-up status report</strong></p><time>Earlier this week · Demo Pharmacist · Preview only</time></div></div>
+</div>
+</div>
+</div>
+<div class="notice">This reports page is a visual prototype. It does not query a database, calculate clinical performance indicators or export patient information. All figures and report entries are fictional.</div>
 </section>
 <section class="page" id="activity">
 <div class="pagehead"><div><div class="eyebrow">Accountability</div><h1>Activity log</h1><div class="muted">Sample audit events shown for interface demonstration.</div></div></div>
